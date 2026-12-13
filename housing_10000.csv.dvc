@@ -1,0 +1,5 @@
+outs:
+- md5: cd7b6388e7b65d2347542dc26eea9013
+  size: 699961
+  hash: md5
+  path: housing_10000.csv
